@@ -13,15 +13,6 @@
     <a href="https://medium.com/@sant1" target="_blank">
       <img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" />
     </a>
-    <a href="https://staggi.app" target="_blank">
-      <img src="https://img.shields.io/badge/Staggi-staggi.app-0F172A?style=for-the-badge&style=flat-square" alt="Staggi" />
-    </a>
-    <a href="https://vaitorinho.com" target="_blank">
-      <img src="https://img.shields.io/badge/Vai_Torinho-vaitorinho.com-064E3B?style=for-the-badge&style=flat-square" alt="Vai Torinho" />
-    </a>
-    <a href="https://open.spotify.com/show/0pdz23yZZP9zeZQsRABZX2" target="_blank">
-      <img src="https://img.shields.io/badge/AI_Podcast-Spotify-1DB954?style=for-the-badge&logo=spotify&logoColor=white" alt="Spotify Podcast" />
-    </a>
   </p>
 
 </div>
@@ -37,9 +28,24 @@ Local-first desktop workspace and AI-native assistant built for investment advis
 * **Advisor execution speed:** Streamable blocks, portfolio alerts, and structured proposal/workflow tooling.
 * **Architecture mindset:** Decoupling deterministic data/execution layers from probabilistic LLM reasoning for speed, auditability, and control.
 
+<p align="left">
+  <a href="https://staggi.app" target="_blank">
+    <img src="https://img.shields.io/badge/Staggi-staggi.app-0F172A?style=for-the-badge&logo=windows-terminal&logoColor=38BDF8" alt="Staggi" />
+  </a>
+</p>
+
 #### More Projects
 * **[Vai Torinho (`vaitorinho.com`)](https://vaitorinho.com):** Web platform and content initiative connected to market analysis, insights, and digital products.
 * **AI Economics Podcast ([Spotify](https://open.spotify.com/show/0pdz23yZZP9zeZQsRABZX2)):** Economics and financial markets show produced with AI workflows, translating macro events and market themes into accessible episodes and short-form cuts.
+
+<p align="left">
+  <a href="https://vaitorinho.com" target="_blank">
+    <img src="https://img.shields.io/badge/Vai_Torinho-vaitorinho.com-064E3B?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Vai Torinho" />
+  </a>
+  <a href="https://open.spotify.com/show/0pdz23yZZP9zeZQsRABZX2" target="_blank">
+    <img src="https://img.shields.io/badge/AI_Podcast-Spotify-1DB954?style=for-the-badge&logo=spotify&logoColor=white" alt="Spotify Podcast" />
+  </a>
+</p>
 
 ---
 
