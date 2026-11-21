@@ -3,7 +3,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&pause=1200&color=38BDF8&center=true&vCenter=true&repeat=true&width=720&lines=Daniel+Santana+%E2%80%94+Engineering+Manager;Building+Staggi+(staggi.app)+for+Wealth+Managers;Deterministic+Data+%26+AI+Systems+in+Finance" alt="Typing SVG" />
 
   <p align="center">
-    <strong>Engineering Manager @ BTG Pactual</strong> · Creator of <strong>Staggi</strong> · Wealth, Data &amp; AI Systems
+    <strong>Engineering Manager</strong> · Creator of <strong>Staggi</strong> &amp; <strong>Vai Torinho</strong> · Wealth, Data &amp; AI Systems
   </p>
 
   <p align="center">
@@ -16,19 +16,30 @@
     <a href="https://staggi.app" target="_blank">
       <img src="https://img.shields.io/badge/Staggi-staggi.app-0F172A?style=for-the-badge&style=flat-square" alt="Staggi" />
     </a>
+    <a href="https://vaitorinho.com" target="_blank">
+      <img src="https://img.shields.io/badge/Vai_Torinho-vaitorinho.com-064E3B?style=for-the-badge&style=flat-square" alt="Vai Torinho" />
+    </a>
+    <a href="https://open.spotify.com/show/0pdz23yZZP9zeZQsRABZX2" target="_blank">
+      <img src="https://img.shields.io/badge/AI_Podcast-Spotify-1DB954?style=for-the-badge&logo=spotify&logoColor=white" alt="Spotify Podcast" />
+    </a>
   </p>
 
 </div>
 
 ---
 
-### Flagship Project — Staggi (`staggi.app`)
+### Projects & Ecosystem
 
-Local-first desktop workspace and AI-native assistant built for investment advisors and wealth managers, combining deterministic financial data with context-aware workflows:
+#### Flagship — Staggi (`staggi.app`)
+Local-first desktop workspace and AI-native assistant built for investment advisors, wealth managers, and consultants, combining deterministic financial data with context-aware workflows:
 
-* **Pre-meeting & client intelligence:** Context preparation, client-specific news and corporate event correlation, and portfolio alerts.
-* **Advisor execution speed:** Streamable inline insights, live call support, and structured proposal/workflow tooling.
-* **Architecture mindset:** Decoupling reliable data/execution layers from probabilistic LLM reasoning for speed, auditability, and control.
+* **Pre-meeting & live call intelligence:** Ready-to-use meeting prep, quick live-call answers, inline charts on demand, and client-specific news/corporate event correlation.
+* **Advisor execution speed:** Streamable blocks, portfolio alerts, and structured proposal/workflow tooling.
+* **Architecture mindset:** Decoupling deterministic data/execution layers from probabilistic LLM reasoning for speed, auditability, and control.
+
+#### More Projects
+* **[Vai Torinho (`vaitorinho.com`)](https://vaitorinho.com):** Web platform and content initiative connected to market analysis, insights, and digital products.
+* **AI Economics Podcast ([Spotify](https://open.spotify.com/show/0pdz23yZZP9zeZQsRABZX2)):** Economics and financial markets show produced with AI workflows, translating macro events and market themes into accessible episodes and short-form cuts.
 
 ---
 
